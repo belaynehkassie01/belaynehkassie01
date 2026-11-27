@@ -1,6 +1,6 @@
 # Hi, I'm Belayneh Kassie 👋
 
-### Junior Full-Stack Developer | React.js | Node.js | Express.js | MySQL
+###  Full-Stack Developer | React.js | Node.js | Express.js | MySQL
 
 I'm a Computer Science student at the University of Gondar and a Full-Stack Web Developer passionate about building responsive, user-focused web applications and solving real-world problems through software.
 
